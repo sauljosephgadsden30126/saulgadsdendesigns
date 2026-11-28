@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Creator: CorelDRAW X5 -->
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="35px" height="35px" shape-rendering="geometricPrecision" text-rendering="geometricPrecision" image-rendering="optimizeQuality" fill-rule="evenodd" clip-rule="evenodd"
+viewBox="0 0 35 35"
+ xmlns:xlink="http://www.w3.org/1999/xlink">
+ <defs>
+    <linearGradient id="id0" gradientUnits="userSpaceOnUse" x1="17.5" y1="2.67166" x2="17.5" y2="32.3283">
+     <stop offset="0" stop-color="white"/>
+     <stop offset="1" stop-color="#E6E6E6"/>
+    </linearGradient>
+ </defs>
+ <g id="Layer_x0020_1">
+  <metadata id="CorelCorpID_0Corel-Layer"/>
+  <g id="_868926432">
+   <path fill="url(#id0)" fill-rule="nonzero" d="M32 31l0 -27c0,-1 -1,-1 -1,-1l-2 0 -22 0 -2 0c-1,0 -1,1 -1,1l0 24 0 2c0,1 1,1 1,1l15 0 0 -12 -4 0 0 -4 4 0 0 -4c0,-3 2,-4 4,-4l4 0 0 4 -2 0c-1,0 -2,1 -2,2l0 3 4 0 0 4 -4 0 0 12 5 0 2 0c1,0 1,-1 1,-1z"/>
+   <path fill="none" fill-rule="nonzero" d="M31 32l-8 0 0 -12 4 0 0 -4 -4 0 0 -4c0,-1 1,-2 2,-2l2 0 0 -3 -4 0c-2,0 -4,2 -4,4l0 5 -4 0 0 4 4 0 0 12 -15 0c-1,0 -2,-1 -2,-2l0 -27c0,-1 1,-2 2,-2l27 0c1,0 2,1 2,2l0 27c0,1 -1,2 -2,2zm-7 0l0 0 7 0c1,0 1,-1 1,-1l0 -27c0,-1 -1,-1 -1,-1l-27 0c-1,0 -1,1 -1,1l0 27c0,1 1,1 1,1l15 0 0 -12 -4 0 0 -4 4 0 0 -4c0,-3 2,-5 4,-5l4 0 0 4 -2 0c-1,0 -2,1 -2,2l0 3 4 0 0 4 -4 0 0 12z"/>
+  </g>
+ </g>
+</svg>
